@@ -66,7 +66,9 @@ En `experiments/` quedan las 4 pruebas de componentes por separado (mapeo de bot
 
 ## 📸 Demo
 
-*(Agrega aquí una foto o video corto del circuito armado y funcionando.)*
+<img src="media/montaje-oled-pixmob.jpeg" alt="OLED mostrando el efecto VERY_SLOW_PINK mientras la manilla Pixmob se enciende" width="450">
+
+Modo Pixmob en acción: la OLED muestra el efecto que se está transmitiendo (`VERY_SLOW_PINK`) con la hora fija arriba, mientras la manilla responde al comando infrarrojo.
 
 ## 🧠 Contexto de construcción
 
